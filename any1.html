@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>
+            test
+        </title>
+        
+    </head>
+    <body>
+        <h2>
+            Programming Course Registration
+        </h2>
+        <form method="get">
+            <div>
+            <label for="name">full name</label>
+            <input id="name" 
+            type="text" 
+            name="full name" 
+            required 
+            minlength="5" 
+            maxlength="30" 
+            autofocus>
+        </div>
+        <br>
+        <div>
+            <label for="em">Email</label>
+            <input id="em" 
+            type="email" 
+            name="email" 
+            required>
+        </div>
+        <br>
+        <div>
+            <label for="pass">Password</label>
+            <input id="pass" 
+            type="password" 
+            name="password" 
+            required 
+            minlength="8" >
+        </div>
+        <br>
+        <div>
+            <label> sex:</label>
+        <input id="sex" type="radio" name="sex">
+        <label for="sex"> Male</label>
+        <input id="se" type="radio" name="sex" checked>
+        <label for="se">Female</label>
+        </div>
+        <br>
+        <div>
+            <label for="date">Date</label>
+            <input id="date" 
+            type="date" 
+            name="date" required>
+                
+        </div>
+        <br>
+<div>
+<label>Skills :</label>
+<input  id="s" type="checkbox" name="Skills" checked> 
+<label for="s">HTML</label>
+<input  id="k" type="checkbox" name="Skills"> 
+<label for="k">CSS</label>
+<input  id="i" type="checkbox" name="Skills"> 
+<label for="i">javascript</label>
+<input  id="l" type="checkbox" name="Skills"> 
+<label for="l">python</label>
+</div>
+<br>
+<div>
+    <label for="level">level</label>
+<select id="level" name="level">
+<option selected>Beginner</option>
+<option>intermediate</option>
+<option> advanced</option>
+</select>
+</div>
+<br>
+<div>
+    <label for="about"> About Yourself</label>
+<textarea id="about"  name="about" rows="5" cols="20">
+    Tell us about Yourself
+</textarea>
+</div>
+<br>
+<div>
+<label for="photo">Enter your photo</label>
+<input id="photo" type="file" name="photo">
+</div>
+<br>
+<input type="submit">
+<input type="reset">
+        </form>
+    </body>
+    
+</html>
